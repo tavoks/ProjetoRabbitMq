@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ProjetoRabbitMq": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
